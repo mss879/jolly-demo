@@ -7,9 +7,9 @@ import { Sala } from "./designs/Sala";
 import { Footer } from "./Footer";
 
 const tabs = [
-  { id: "atelier", num: "01", name: "Atelier", sub: "Editorial · image hero" },
-  { id: "boutique", num: "02", name: "Boutique", sub: "Shop · slider hero" },
-  { id: "sala", num: "03", name: "Sala", sub: "Immersive · WebGL" },
+  { id: "atelier", num: "01", name: "Option 1", sub: "Editorial · image hero" },
+  { id: "boutique", num: "02", name: "Option 2", sub: "Shop · slider hero" },
+  { id: "sala", num: "03", name: "Option 3", sub: "Immersive · WebGL" },
 ] as const;
 
 type TabId = (typeof tabs)[number]["id"];
